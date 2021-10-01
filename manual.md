@@ -181,7 +181,7 @@ sudo systemctl start mysqld
 
 > 管理画面URL
 
-http://localhost:3000/admin
+http://さくらVPSホスト:3000/admin
 
 > ダンプ、リストア
 
