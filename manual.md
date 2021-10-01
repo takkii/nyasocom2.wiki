@@ -176,7 +176,7 @@ genie -s
 sudo systemctl start mysqld
 # sudo systemctl enable mysqld
 
-Sakura VPS
+# Sakura VPS
 sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock
 ----------------
 ```
@@ -184,7 +184,7 @@ sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock
 > 管理画面URL
 
 ```markdown
-http://さくらVPSホスト:3000/admin
+http://tk2-410-46434.vs.sakura.ne.jp:3000/admin
 ```
 
 > ダンプ、リストア
