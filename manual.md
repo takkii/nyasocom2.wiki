@@ -183,9 +183,7 @@ sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock
 
 > 管理画面URL
 
-```markdown
 http://tk2-410-46434.vs.sakura.ne.jp:3000/admin
-```
 
 > ダンプ、リストア
 
