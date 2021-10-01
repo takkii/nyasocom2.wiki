@@ -176,9 +176,13 @@ genie -s
 sudo systemctl start mysqld
 # sudo systemctl enable mysqld
 
-# Sakura VPS
-sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock
+
 ----------------
+# Sakura VPS
+----------------
+
+sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock
+
 ```
 
 > 管理画面URL
