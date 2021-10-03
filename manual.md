@@ -181,9 +181,9 @@ sudo systemctl start mysqld
 # Sakura VPS
 ----------------
 
-sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock
-
 ```
+
+<s>sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock</s>
 
 > 管理画面URL
 
