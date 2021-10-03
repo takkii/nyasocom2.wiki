@@ -181,6 +181,8 @@ sudo systemctl start mysqld
 # Sakura VPS
 ----------------
 
+rails s -b 0.0.0.0
+
 ```
 
 <s>sudo ln -s /var/run/mysqld/mysqld.sock /tmp/mysql.sock</s>
