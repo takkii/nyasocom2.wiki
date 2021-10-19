@@ -211,6 +211,13 @@ rails db:dump_reset
 
 #※ リストア有り
 rails db:dump_reset_restore
+
+# デフォルト
+rails db:default_db
+
+# データベース入れ直しデフォルト
+rails db:my_default_db
+
 ```
 
 ※ ダンプ、リストアの対象、自前MySQLのDBすべてです。
