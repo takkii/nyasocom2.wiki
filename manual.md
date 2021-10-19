@@ -178,6 +178,14 @@ sudo systemctl start mysqld
 # sudo systemctl enable mysqld
 
 ※ WSL2では2つのディストロでmysqlプロセスは起動できないみたいです。
+
+rmagick
+sudo dnf --enablerepo=powertools install lcms2-devel
+sudo dnf --enablerepo=powertools install ghostscript-devel
+sudo dnf --enablerepo=powertools install openexr-devel
+sudo dnf --enablerepo=powertools install jasper-devel
+sudo yum -y install ImageMagick ImageMagick-devel
+
 ----------------
 # Sakura VPS
 ----------------
