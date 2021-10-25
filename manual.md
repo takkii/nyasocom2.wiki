@@ -147,6 +147,17 @@ Ctrl + C
 TypeScriptが必要になれば戻します。
 
 ----------------
+# MacOS big sur
+----------------
+
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/tmp/mysql.sock' (2)
+sudo touch /tmp/mysql.sock
+sudo chown takkii /tmp/mysql.sock
+
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/tmp/mysql.sock' (38)
+sudo mysql.server start
+
+----------------
 #wsl (ubuntu)
 ----------------
 sudo service mysql start
