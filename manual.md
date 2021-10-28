@@ -157,6 +157,9 @@ sudo chown takkii /tmp/mysql.sock
 ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/tmp/mysql.sock' (38)
 sudo mysql.server start
 
+自動起動
+brew services start mysql
+
 ----------------
 #wsl (ubuntu)
 ----------------
