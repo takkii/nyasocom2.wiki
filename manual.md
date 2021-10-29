@@ -158,7 +158,7 @@ ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/tmp/mys
 sudo mysql.server start
 
 自動起動
-sudo brew services start mysql
+brew services start mysql
 
 ※ sudoはないようにできるかも。
 
