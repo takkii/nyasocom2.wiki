@@ -222,6 +222,9 @@ http://tk2-410-46434.vs.sakura.ne.jp:3000/admin
 # destroyするときのために
 rails g task db
 
+# 定期的にバックアップ
+rails db:my_dump_backup
+
 # ダンプ
 rails db:dump
 
