@@ -247,6 +247,16 @@ rails db:default_db
 rails db:my_default_db
 ```
 
+Windows MySQL2
+
+$HOME　直下　
+
+http://cdn.mysql.com/Downloads/Connector-C/mysql-connector-c-6.1.11-win32.zip
+
+```markdown
+gem install mysql2 --platform=ruby -- '--with-mysql-lib="$HOME\mysql-connector-c-6.1.11-win32\lib" --with-mysql-include="$HOME\mysql-connector-c-6.1.11-win32\include" --with-mysql-dir="$HOME\mysql-connector-c-6.1.11-win32"'
+```
+
 ※ ダンプ、リストアの対象、自前MySQLのDBすべてです。
 
 ### 鬼灯のレイアウト
