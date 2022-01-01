@@ -266,6 +266,12 @@ gem install mysql2 --platform=ruby -- '--with-mysql-lib="C:\Users\sudok\mysql-co
 ALTER DATABASE nyasocom_beta_development DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 ```
 
+#### リストア、Powershell
+
+```markdown
+cmd /c 'mysql -u root -p < backup/2022-01-01_nyasocom2_backup.dump'
+```
+
 ### 鬼灯のレイアウト
 
 ![鬼灯レイアウト(傘挙動 青→白)](https://github.com/takkii/nyasocom2/blob/main/public/images/hozuki.gif)
