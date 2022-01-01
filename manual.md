@@ -1,5 +1,12 @@
 ## Project Name, nyasocom2.
 
+```markdown
+# env
+・ ubuntu server
+・ ruby-3.1.0 + YJIT
+・ rails-6.1.4.4
+```
+
 _nyasocomのRails版_
 
 ※ nyasocom_betaの名称も使用しています。
