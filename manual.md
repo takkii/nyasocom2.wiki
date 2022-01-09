@@ -279,6 +279,12 @@ ALTER DATABASE nyasocom_beta_development DEFAULT CHARACTER SET utf8mb4 COLLATE u
 cmd /c 'mysql -u root -p < backup/2022-01-01_nyasocom2_backup.dump'
 ```
 
+### キャッシュ
+
+```markdown
+rake tmp:cache:clear
+```
+
 ### 鬼灯のレイアウト
 
 ![鬼灯レイアウト(傘挙動 青→白)](https://github.com/takkii/nyasocom2/blob/main/public/images/hozuki.gif)
