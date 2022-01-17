@@ -284,6 +284,9 @@ cmd /c 'mysql -u root -p < backup/2022-01-01_nyasocom2_backup.dump'
 ```markdown
 rake tmp:cache:clear
 ```
+#### ログイン時の認証メールをブラウザで処理できます。
+
+[letter_opener](http://tk2-410-46434.vs.sakura.ne.jp:3000/mail/letter/web/open/engine)
 
 ### 鬼灯のレイアウト
 
