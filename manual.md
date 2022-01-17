@@ -288,6 +288,8 @@ rake tmp:cache:clear
 
 [letter_opener](http://tk2-410-46434.vs.sakura.ne.jp:3000/mail/letter/web/open/engine)
 
+※ アカウント登録時に認証するとき、letter_opener側がlocalhostで返すので、URLをサーバのドメインに修正し実行する必要があります。
+
 ### 鬼灯のレイアウト
 
 ![鬼灯レイアウト(傘挙動 青→白)](https://github.com/takkii/nyasocom2/blob/main/public/images/hozuki.gif)
