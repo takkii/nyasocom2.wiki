@@ -288,7 +288,15 @@ rake tmp:cache:clear
 
 [letter_opener](http://tk2-410-46434.vs.sakura.ne.jp:3000/mail/letter/web/open/engine)
 
-※ アカウント登録時に認証するとき、letter_opener側がlocalhostで返すので、URLをサーバのドメインに修正し実行する必要があります。
+#### 注意
+
+> ※ アカウント登録時に認証するとき、
+
+> letter_opener側がlocalhostで返すので、
+
+> URLをサーバのドメインに修正し実行する必要があります。
+
+他の認証でも、同じように処理します。
 
 ### 鬼灯のレイアウト
 
