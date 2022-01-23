@@ -4,7 +4,7 @@
 # env
 ・ ubuntu server
 ・ ruby-3.1.0 + YJIT
-・ rails-6.1.4.4
+・ rails-7.0.1
 ```
 
 _nyasocomのRails版_
