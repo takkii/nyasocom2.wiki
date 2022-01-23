@@ -25,18 +25,9 @@ _nyasocomのRails版_
 
 > 動作確認
 
-<s>- Windows ×</s>
-<s>※ 起動時、no implicit conversion of Hash into Integerを踏んでerror画面へ変移するため。</s>
-
 ```markdown
--Windows ○
-RubyInstaller2 + MSYS2で動作確認
-他に、Windows版MySQL8を入れる必要あり。他、依存ライブラリも。
-下記に、mysql2を入れる手順表示。
-
-- UNIX系統 (MacOS and Ubuntu 20.04(wsl) ) ○
-※ main and develop branch → MacOS
-※ wsl branch → ubuntu20.04(wsl)
+- Windows ○
+- UNIX系 ○
 ```
 
 ### ログインするためには
