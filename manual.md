@@ -42,49 +42,29 @@ RubyInstaller2 + MSYS2で動作確認
 ### ログインするためには
 
 ```markdown
-> .bashrc or etc shell.
-export NYASOCOM_BETA_DATABASE_PASSWORD="database password"
+# 環境構築
+cp settings.sample.yml config/settings.yml
 
-> Google アカウントを登録
-
-config/environments/development.rb
-
-> 67-68 行目 認証時 Google アカウント指定
-:username => Settings.gmail[:user_name],
-:password => Settings.gmail[:password],
-
-> config/database.yml
-password: <%= Settings.database.password %>
-
-> 環境構築
-> cp settings.sample.yml config/settings.yml
-
+# settings.yml
 database:
   password: "Your_Local_MySQL_Password"
 ```
 
-### Google セキュリティ管理
+#### ログイン時の認証メールをブラウザで処理できます。
 
-[Google_Access_Admin](https://www.google.com/settings/security/lesssecureapps)
+[letter_opener](http://tk2-410-46434.vs.sakura.ne.jp:3000/mail/letter/web/open/engine)
 
-```markdown
-> セキュリティを下げておく → 認証後、設定を戻す
-
-sign up → Gmail and Gmail パスワード登録
-→ Gmail に本登録メールが届く → 認証
-```
-
-<s>Gmail でメールが受信できなかった場合</s>
-
-※ HEADでは確認用メール認証を解除しました。
+#### 注意
 
 ```markdown
-rails server 実行コンソール内
+※ アカウント登録時に認証するとき、
 
-<p>Welcome karuma.reason@gmail.com!</p>
-<p>You can confirm your account email through the link below:</p>
-<p><a href="　(URL and TOKEN)　"> (URL and TOKENをブラウザに貼り付けで本人確認できる) Confirm my account</a></p>
+letter_opener側がlocalhostで返すので、
+
+URLをサーバのドメインに修正し実行する必要があります。
 ```
+
+他の認証でも、同じように処理します。
 
 ### 管理者権限付与
 
@@ -93,24 +73,6 @@ rails c
 
 user = User.find(1) # 管理者対象を User(id 番号指定)
 user.update_attribute(:admin, "true") # 指定した番号の User を登録
-```
-
-### 管理者のみ管理画面設定 (11~12 行目)
-
-> config/initializers/rails_admin.rb
-
-```markdown
-## == CancanCan ==
-
-config.authorize_with :cancancan
-```
-
-### macports (対処: mysql57)
-
-```markdown
-Mysql2::Error::ConnectionError: Can't connect to local MySQL server through socket '/tmp/mysql.sock' (2)
-
-sudo ln -s /opt/local/var/run/mysql57/mysqld.sock /tmp/mysql.sock
 ```
 
 ### 新レイアウト適用
@@ -284,19 +246,6 @@ cmd /c 'mysql -u root -p < backup/2022-01-01_nyasocom2_backup.dump'
 ```markdown
 rake tmp:cache:clear
 ```
-#### ログイン時の認証メールをブラウザで処理できます。
-
-[letter_opener](http://tk2-410-46434.vs.sakura.ne.jp:3000/mail/letter/web/open/engine)
-
-#### 注意
-
-> ※ アカウント登録時に認証するとき、
-
-> letter_opener側がlocalhostで返すので、
-
-> URLをサーバのドメインに修正し実行する必要があります。
-
-他の認証でも、同じように処理します。
 
 ### 鬼灯のレイアウト
 
