@@ -251,7 +251,7 @@ socket: /tmp/mysql.sock
 ```
 
 #### ローカル版
-[open_letter](http://localhost:3000/mail/letter/web/open/engine)
+[letter_opener](http://localhost:3000/mail/letter/web/open/engine)
 
 ※ 修正個所、にゃそこん２のログインまわりiMacだとレイアウト崩れあり。
 
