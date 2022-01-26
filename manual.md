@@ -250,6 +250,9 @@ gem install mysql2 -v '0.5.3' -- --with-opt-dir=$(brew --prefix openssl) --with-
 socket: /tmp/mysql.sock 
 ```
 
+#### ローカル版
+[open_letter](http://localhost:3000/mail/letter/web/open/engine)
+
 ※ 修正個所、にゃそこん２のログインまわりiMacだとレイアウト崩れあり。
 
 ### 鬼灯のレイアウト
