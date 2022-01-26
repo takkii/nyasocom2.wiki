@@ -238,6 +238,20 @@ cmd /c 'mysql -u root -p < backup/2022-01-01_nyasocom2_backup.dump'
 rake tmp:cache:clear
 ```
 
+#### Intel Mac
+
+```markdown
+# mysql2
+gem install mysql2 -v '0.5.3' -- --with-opt-dir=$(brew --prefix openssl) --with-ldflags=-L/usr/local/Cellar/zstd/1.5.2/lib
+```
+
+```markdown
+# database.yml
+socket: /tmp/mysql.sock 
+```
+
+※ 修正個所、にゃそこん２のログインまわりiMacだとレイアウト崩れあり。
+
 ### 鬼灯のレイアウト
 
 ![鬼灯レイアウト(傘挙動 青→白)](https://github.com/takkii/nyasocom2/blob/main/public/images/hozuki.gif)
