@@ -245,6 +245,8 @@ rake tmp:cache:clear
 gem install mysql2 -v '0.5.3' -- --with-opt-dir=$(brew --prefix openssl) --with-ldflags=-L/usr/local/Cellar/zstd/1.5.2/lib
 ```
 
+[Qiita_mysql2](https://qiita.com/takkii/items/a58898ad1f6128cd127c)
+
 ```markdown
 # database.yml
 socket: /tmp/mysql.sock 
