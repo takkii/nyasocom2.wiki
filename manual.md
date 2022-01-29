@@ -257,6 +257,16 @@ socket: /tmp/mysql.sock
 
 ※ 修正個所、にゃそこん２のログインまわりiMacだとレイアウト崩れあり。
 
+#### VPSサーバ側SOXインストール
+
+```markdown
+sudo apt-get install alsa-utils sox libsox-fmt-all
+```
+
+#### Windows側SOXインストール
+
+[Win_SOX](https://sourceforge.net/projects/sox/) | [依存DLL](https://www.videohelp.com/software?d=sox-14.4.0-libmad-libmp3lame.zip)
+
 ### 鬼灯のレイアウト
 
 ![鬼灯レイアウト(傘挙動 青→白)](https://github.com/takkii/nyasocom2/blob/main/public/images/hozuki.gif)
