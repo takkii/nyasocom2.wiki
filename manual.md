@@ -255,8 +255,6 @@ socket: /tmp/mysql.sock
 #### ローカル版
 [letter_opener](http://localhost:3000/mail/letter/web/open/engine)
 
-※ 修正個所、にゃそこん２のログインまわりiMacだとレイアウト崩れあり。
-
 #### VPSサーバ側SOXインストール
 
 ```markdown
@@ -266,6 +264,8 @@ sudo apt-get install alsa-utils sox libsox-fmt-all
 #### Windows側SOXインストール
 
 [Win_SOX](https://sourceforge.net/projects/sox/) | [依存DLL](https://www.videohelp.com/software?d=sox-14.4.0-libmad-libmp3lame.zip)
+
+※ 現状、Propshaftなどに移行するにはもう少し時間が必要。
 
 ### 鬼灯のレイアウト
 
