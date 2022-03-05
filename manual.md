@@ -231,6 +231,8 @@ mv mysql-connector-c-6.1.11-win32 ~/
 gem install mysql2 --platform=ruby -- '--with-mysql-lib="C:\Users\sudok\mysql-connector-c-6.1.11-win32\lib" --with-mysql-include="C:\Users\sudok\mysql-connector-c-6.1.11-win32\include" --with-mysql-dir="C:\Users\sudok\mysql-connector-c-6.1.11-win32"'
 ```
 
+[Windows_mysql2](https://qiita.com/takkii/items/f652df5cc30c2ea29aff)
+
 ```markdown
 ALTER DATABASE nyasocom_beta_development DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 ```
