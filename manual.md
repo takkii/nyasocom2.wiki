@@ -218,6 +218,8 @@ rails db:my_default_db
 
 ### for example
 
+[mysql-connector-c-6.1.11-win32.zip](http://cdn.mysql.com/Downloads/Connector-C/mysql-connector-c-6.1.11-win32.zip)
+
 ```markdown
 gem install mysql2 --platform=ruby -- '--with-mysql-lib="C:\Users\sudok\mysql-connector-c-6.1.11-win32\lib" --with-mysql-include="C:\Users\sudok\mysql-connector-c-6.1.11-win32\include" --with-mysql-dir="C:\Users\sudok\mysql-connector-c-6.1.11-win32"'
 ```
