@@ -11,7 +11,9 @@ _nyasocomのRails版_
 
 ※ nyasocom_betaの名称も使用しています。
 
-試作品として当初は作っていました。その後、nyasocom2として公開しました。
+試作品として当初は作っていました。その後、nyasocom2としてさくらVPSで公開していました。
+
+現在はOSSとしてそのままGitHubで公開し、nyasocom_frameに追加しました。
 
 ### Web Library System Name is '鬼灯'
 
