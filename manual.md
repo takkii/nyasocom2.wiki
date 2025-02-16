@@ -278,8 +278,6 @@ sudo apt-get install alsa-utils sox libsox-fmt-all
 
 [Win_SOX](https://sourceforge.net/projects/sox/) | [依存DLL](https://www.videohelp.com/software?d=sox-14.4.0-libmad-libmp3lame.zip)
 
-※ 現状、Propshaftなどに移行するにはもう少し時間が必要。
-
 ### 鬼灯のレイアウト
 
 ![鬼灯レイアウト(傘挙動 青→白)](https://github.com/takkii/nyasocom2/blob/main/public/images/hozuki.gif)
